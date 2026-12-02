@@ -1,0 +1,22 @@
+{
+  "name": "banking-core",
+  "version": "0.1.0",
+  "entry": "README.md",
+  "kind": "project",
+  "description": "Core banking / wallet: customers, accounts, double-entry ledger, transfers, holds, fees, statements and reconciliation, with the safety rules money needs",
+  "layers": [
+    "backend",
+    "frontend",
+    "api",
+    "data",
+    "infra"
+  ],
+  "stack": [
+    "TypeScript",
+    "NestJS",
+    "PostgreSQL"
+  ],
+  "reference": "Patterns from apache/fineract, tigerbeetle/tigerbeetle, formancehq/ledger, mojaloop (no code copied)",
+  "license": "MIT",
+  "origin": "Hashtag AI (original content)"
+}
